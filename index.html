@@ -1,17 +1,35 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Call of Minecraft : Minecraft Warfare — 설치 안내</title><link rel="icon" href="icon.png">
-<style>
-body{margin:0;background:#0c1420;color:#eaf0fa;font:16px/1.65 system-ui,"Malgun Gothic",sans-serif}
-main{max-width:760px;margin:0 auto;padding:32px 20px 60px}
-header{display:flex;gap:18px;align-items:center;border-bottom:3px solid #ffc45f;padding-bottom:18px}
-header img{width:96px;height:96px} h1{margin:0;font-size:26px;color:#ffc45f} .ver{color:#91a5be}
-h2{margin-top:34px;color:#ffd66e;font-size:20px} ol li{margin:8px 0} code{background:#1a2636;padding:1px 6px;border-radius:4px}
+<style data-theme="voxel-field">
+:root{color-scheme:dark;--ground:#090f16;--panel:#121e2a;--edge:#2c4052;--text:#eaf0fa;--blue:#77d5ff;--red:#ff8272}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 16% 0%,#183550 0%,transparent 36rem),radial-gradient(ellipse at 92% 14rem,#301d28 0%,transparent 31rem),var(--ground);color:var(--text);font:16px/1.75 system-ui,"Malgun Gothic",sans-serif}
+main{max-width:960px;margin:0 auto;padding:clamp(20px,6vw,62px) clamp(14px,4vw,32px) 64px}
+header{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:clamp(16px,4vw,32px);min-height:236px;padding:clamp(24px,5vw,54px);border:1px solid var(--edge);border-top:0;background:linear-gradient(115deg,#182f45,#131f2d 63%,#2a202a);box-shadow:0 24px 46px #0005}
+header::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 63%,#b1daf11f 63% 82%,transparent 82%) 0 62%/80px 40px repeat-x,linear-gradient(90deg,transparent 30%,#b1daf114 30% 61%,transparent 61%) 0 82%/100px 44px repeat-x,linear-gradient(#bdd7ee0e 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#bdd7ee0e 1px,transparent 1px) 0 0/28px 28px;mask-image:linear-gradient(90deg,transparent 12%,#000 76%);pointer-events:none}
+header::after{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--blue) 0 36%,#324357 36% 80%,var(--red) 80%);pointer-events:none}
+header img{width:clamp(72px,12vw,116px);height:auto;max-width:100%;aspect-ratio:1;object-fit:contain;flex:none;padding:8px;background:#0b1521;border:1px solid #47657e;box-shadow:5px 5px #0b1521a0}
+header div{min-width:0}
+h1{margin:0;max-width:20ch;color:#f4f8ff;font-size:clamp(1.85rem,5.3vw,3.55rem);line-height:1.08;letter-spacing:-.045em;text-wrap:balance;overflow-wrap:anywhere}
+.ver{margin-top:15px;color:#bdcfe0;font-size:.93rem}
+main>p{margin:16px 0 24px;padding:12px 16px;border:1px solid var(--edge);border-left:3px solid var(--red);background:#15202c;color:#d1deeb;font-size:.92rem}
+.install-panel{--accent:var(--blue);margin-top:16px;padding:clamp(17px,3.6vw,32px);border:1px solid var(--edge);border-top:2px solid var(--accent);background:linear-gradient(135deg,#172735,var(--panel) 55%)}
+.install-panel:nth-of-type(2){--accent:var(--red)}
+.install-panel:nth-of-type(n+3){--accent:#526d86}
+h2{margin:0 0 15px;padding-bottom:12px;border-bottom:1px solid var(--edge);color:#ffd66e;font-size:clamp(1.18rem,3vw,1.36rem);line-height:1.4}
+.install-panel>:last-child{margin-bottom:0}
+ol{padding-inline-start:1.7em} ol li{margin:8px 0;padding-inline-start:.28em} ol li::marker{color:var(--blue);font-weight:700}
+li,p,code{overflow-wrap:anywhere} ul{padding-inline-start:1.4em}
+code{background:#1a2636;padding:1px 6px;border-radius:4px}
 a{color:#6fd3e8} .btn{display:inline-block;background:#ffc45f;color:#101820;font-weight:700;padding:12px 22px;border-radius:6px;text-decoration:none;margin:6px 0}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .note{background:#172231;border-left:3px solid #6fd3e8;padding:10px 14px;border-radius:4px}
+@media(max-width:540px){header{min-height:0;flex-direction:column;align-items:flex-start}header img{width:76px}}
 </style></head><body><main>
 <header><img src="icon.png" alt=""><div><h1>Call of Minecraft : Minecraft Warfare</h1><div class="ver">마인크래프트 자바 26.3 · Fabric · 현재 버전 0.16.0</div></div></header>
 <p>서버 주소는 아직 없습니다. 서버를 열면 여기와 게임에 자동으로 들어갑니다.</p>
+<section class="install-panel">
 <h2>설치 (처음 한 번)</h2>
 <p>마인크래프트 자바 에디션을 산 Microsoft 계정이 필요합니다.</p>
 <ol>
@@ -24,6 +42,8 @@ a{color:#6fd3e8} .btn{display:inline-block;background:#ffc45f;color:#101820;font
 <li>게임이 켜지면 타이틀 화면에서 3초 뒤 서버에 자동으로 접속합니다. 취소하면 싱글플레이를 할 수 있고, 타이틀 화면의 <b>서버 접속</b> 버튼으로 언제든 들어갑니다.</li>
 </ol>
 <p class="note">지우기: Windows 설정 → 앱 → 설치된 앱 → <b>Call of Minecraft : Minecraft Warfare</b> → 제거. 설치 위치는 <code>%LOCALAPPDATA%\CallOfMinecraft</code>입니다. 안의 런처는 <a href="https://prismlauncher.org/">Prism Launcher</a>(GPL-3.0)를 바꾸지 않고 그대로 넣은 것입니다.</p>
+</section>
+<section class="install-panel">
 <h2>Prism Launcher를 이미 쓰고 있다면</h2>
 <ol>
 <li><a href="https://prismlauncher.org/download/">Prism Launcher</a>를 설치합니다 (무료 공식 런처).</li>
@@ -32,14 +52,21 @@ a{color:#6fd3e8} .btn{display:inline-block;background:#ffc45f;color:#101820;font
 <a class="btn" href="https://github.com/foofoocom/minecraft-warfare/releases/latest/download/Call-of-Minecraft-Minecraft-Warfare.zip">Prism용 zip 받기</a></li>
 <li>새로 생긴 <b>Call-of-Minecraft-Minecraft-Warfare</b>을 두 번 눌러 실행합니다(이름은 인스턴스 편집에서 바꿔도 됩니다). 첫 실행 때 마인크래프트·Fabric·Java·모드를 자동으로 받습니다(몇 분 걸릴 수 있습니다).</li>
 </ol>
+</section>
+<section class="install-panel">
 <h2>업데이트</h2>
 <p>할 일이 없습니다. 실행할 때마다 바뀐 파일만 자동으로 받습니다.</p>
 <p class="note">서버가 "모드팩 버전이 다릅니다"라고 하면 게임을 끄고 아이콘(또는 Prism)으로 다시 실행하세요. 새 버전이 막 나왔을 때는 최대 10분쯤 늦게 반영될 수 있습니다.</p>
+</section>
+<section class="install-panel">
 <h2>CurseForge로 혼자 해 보기</h2>
 <p>서버 없이 싱글플레이만 하려면 <a href="https://github.com/foofoocom/minecraft-warfare/releases/latest">릴리스 페이지</a>의 <code>Call-of-Minecraft-…-curseforge.zip</code>을 CurseForge 앱의 Create Custom Profile → Import로 불러와도 됩니다. 이 방법은 자동 업데이트가 되지 않습니다.</p>
+</section>
+<section class="install-panel">
 <h2>문제가 생기면</h2>
 <ul>
 <li>실행 전 창에서 오류가 나면 인터넷 연결을 확인하고 다시 실행하세요.</li>
 <li>게임이 바로 꺼지면 뜨는 로그 창의 내용을 알려 주세요.</li>
 </ul>
+</section>
 </main></body></html>
