@@ -6,7 +6,7 @@ hash = "0ee93fa0528cac432b85c0417f4608d8dc9c9ad9ac2b8dc6c1c9ef4c8d418485"
 
 [[files]]
 file = "mods/breachpoint.pw.toml"
-hash = "812272995f74ca3c595ea8d915d1ea2aa8f5b8973d9608e80d1825e598f4fae0"
+hash = "de6d063b8d49b2931317918ec4a1805f746f3901d51e020fd5c7d94357d888d0"
 metafile = true
 
 [[files]]

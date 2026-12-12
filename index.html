@@ -44,6 +44,19 @@ main>p{margin-top:24px;background:#212c23;border-color:#52634f;border-left-color
 .install-panel:nth-of-type(2){--accent:#ab7556}.install-panel:nth-of-type(n+3){--accent:#65734f}
 h2{color:#e6e4b9} ol li::marker{color:#bbd28a}.note{background:#202c24;border-left-color:#a4b474} code{background:#29362a}
 @media(max-width:540px){main{padding-top:clamp(153px,26svh,224px)}header.tactical-board{padding:24px 16px}.tactical-board h1{font-size:clamp(1.1rem,6.1vw,2rem)}.ver{font-size:.79rem;margin-top:13px}.page-battlefield{height:100svh}}
+
+/* 0.16.1 page parts drawn on the voxel-field theme */
+.big{display:block;text-align:center;font-size:clamp(1.15rem,3.4vw,1.45rem);padding:18px 22px;margin:22px 0 10px;background:#d9ae62;color:#141a12;border-radius:0;font-weight:800;box-shadow:0 6px #6e5326}
+.big:hover{background:#e6bd72}
+.lead{text-align:center;color:#e0e4d0;margin:0 0 8px;text-shadow:1px 1px #101711}
+.warn{background:#2c2618;border-left:3px solid #d9ae62;padding:10px 14px}
+details{margin-top:16px;padding:4px clamp(17px,3.6vw,32px);border:2px solid var(--edge);border-top:4px solid #65734f;background:#18231c;box-shadow:0 6px #0d140f}
+summary{cursor:pointer;font-weight:700;color:#e6e4b9;padding:12px 0}
+details h3{color:#e6e4b9;font-size:1.05rem;margin:18px 0 6px}
+.smart{background:#1f6fc5;color:#fff;max-width:360px;padding:14px 18px;border-radius:2px;font-size:14px;line-height:1.5;margin:10px 0}
+.smart b{font-size:19px;font-weight:600;display:block;margin-bottom:8px} .smart u{color:#fff}
+.smart .row{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+.smart span{border:1px solid #fff;padding:4px 18px} .smart .hit{outline:3px solid #ffc45f;outline-offset:2px}
 </style></head><body>
 <svg class="voxel-art page-battlefield" aria-hidden="true" focusable="false" viewBox="0 72 1000 398" preserveAspectRatio="xMaxYMid slice" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="field-sky" x2="0" y2="1"><stop stop-color="#242e2b"/><stop offset=".57" stop-color="#6d7261"/><stop offset="1" stop-color="#323a31"/></linearGradient><radialGradient id="field-light"><stop stop-color="#f0bd78" stop-opacity=".7"/><stop offset="1" stop-color="#e4ad60" stop-opacity="0"/></radialGradient><pattern id="field-grain" width="23" height="19" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".10" d="M3 3h4v3H3zM14 11h5v4h-5z"/><path fill="#000" opacity=".15" d="M0 16h5v3H0zM11 1h8v3h-8z"/></pattern></defs>
@@ -64,46 +77,58 @@ h2{color:#e6e4b9} ol li::marker{color:#bbd28a}.note{background:#202c24;border-le
 </svg>
 <main>
 <header class="tactical-board"><div><h1><span>Call of Minecraft :</span>
-<span>Minecraft WARFARE</span></h1><div class="ver">마인크래프트 자바 26.3 · Fabric · 현재 버전 0.16.0</div></div></header>
+<span>Minecraft WARFARE</span></h1><div class="ver">마인크래프트 자바 26.3 · Fabric · 현재 버전 0.16.1</div></div></header>
 <p>서버 주소는 아직 없습니다. 서버를 열면 여기와 게임에 자동으로 들어갑니다.</p>
+<p id="other-os" class="warn" hidden>이 설치 파일은 <b>Windows용</b>입니다. Mac·Linux에서는 아래 <b>다른 방법으로 설치</b>의 Prism Launcher 방법을 쓰세요.</p>
+<a class="btn big" href="https://github.com/callofminecraft-fo/callofminecraft-fo.github.io/releases/latest/download/Call-of-Minecraft-Setup.exe">게임 설치하기 (Windows)</a>
+<div class="lead">필요한 것이 모두 들어 있습니다. 다른 프로그램을 먼저 설치하지 않아도 됩니다.<br>
+Prism Launcher를 이미 쓰고 있다면 런처를 새로 설치하지 않고 거기에 게임만 추가합니다.</div>
 <section class="install-panel">
-<h2>설치 (처음 한 번)</h2>
+<h2>설치 순서 (처음 한 번)</h2>
 <p>마인크래프트 자바 에디션을 산 Microsoft 계정이 필요합니다.</p>
 <ol>
-<li>아래 버튼으로 <b>Call-of-Minecraft-Setup.exe</b>을 받아 실행합니다.<br>
-<a class="btn" href="https://github.com/foofoocom/minecraft-warfare/releases/latest/download/Call-of-Minecraft-Setup.exe">설치 파일 받기 (Windows)</a></li>
-<li>Windows가 <b>"Windows의 PC 보호"</b> 창을 띄우면 <b>추가 정보 → 실행</b>을 누릅니다. 유료 서명 인증서를 쓰지 않은 개인 제작 프로그램이라 뜨는 창입니다.</li>
+<li>위 버튼으로 받은 <b>Call-of-Minecraft-Setup.exe</b>을 실행합니다.</li>
+<li>Windows가 아래 같은 파란 창을 띄우면 <b>추가 정보</b>를 누른 뒤 <b>실행</b>을 누릅니다. 유료 서명 인증서를 쓰지 않은 개인 제작 프로그램이라 뜨는 창입니다.
+<div class="smart" aria-hidden="true"><b>Windows의 PC 보호</b>Microsoft Defender SmartScreen에서 인식할 수 없는 앱의 시작을 차단했습니다. 이 앱을 실행하면 PC가 위험에 노출될 수 있습니다.<br><u class="hit">추가 정보</u>
+<div class="row"><span class="hit">실행</span><span>실행 안 함</span></div></div></li>
 <li>설치가 끝나면 바탕화면과 시작 메뉴에 <b>Call of Minecraft</b> 아이콘이 생깁니다. 눌러서 실행합니다.</li>
-<li>처음 한 번만 설정 창이 뜹니다. <b>Microsoft 계정으로 로그인</b>한 뒤 마침을 누르세요. 첫 실행 때 마인크래프트·Java·모드를 자동으로 받습니다(몇 분 걸릴 수 있습니다).</li>
+<li>처음 한 번은 <b>Microsoft 계정으로 로그인</b>합니다(Prism Launcher를 이미 쓰던 사람은 그 로그인을 그대로 씁니다). 첫 실행 때 마인크래프트·Java·모드를 자동으로 받습니다(몇 분 걸릴 수 있습니다).</li>
 <li>그다음부터는 아이콘만 누르면 업데이트를 확인한 뒤 바로 게임이 켜집니다.</li>
 <li>게임이 켜지면 타이틀 화면에서 3초 뒤 서버에 자동으로 접속합니다. 취소하면 싱글플레이를 할 수 있고, 타이틀 화면의 <b>서버 접속</b> 버튼으로 언제든 들어갑니다.</li>
-</ol>
-<p class="note">지우기: Windows 설정 → 앱 → 설치된 앱 → <b>Call of Minecraft : Minecraft Warfare</b> → 제거. 설치 위치는 <code>%LOCALAPPDATA%\CallOfMinecraft</code>입니다. 안의 런처는 <a href="https://prismlauncher.org/">Prism Launcher</a>(GPL-3.0)를 바꾸지 않고 그대로 넣은 것입니다.</p>
-</section>
-<section class="install-panel">
-<h2>Prism Launcher를 이미 쓰고 있다면</h2>
-<ol>
-<li><a href="https://prismlauncher.org/download/">Prism Launcher</a>를 설치합니다 (무료 공식 런처).</li>
-<li>Prism을 켜고 오른쪽 위 <b>계정 → 계정 관리 → Microsoft 추가</b>로 로그인합니다. 마인크래프트 자바 에디션을 산 계정이어야 합니다.</li>
-<li>아래 버튼으로 <b>Call-of-Minecraft-Minecraft-Warfare.zip</b>을 받아, Prism 창에 끌어다 놓고 확인을 누릅니다.<br>
-<a class="btn" href="https://github.com/foofoocom/minecraft-warfare/releases/latest/download/Call-of-Minecraft-Minecraft-Warfare.zip">Prism용 zip 받기</a></li>
-<li>새로 생긴 <b>Call-of-Minecraft-Minecraft-Warfare</b>을 두 번 눌러 실행합니다(이름은 인스턴스 편집에서 바꿔도 됩니다). 첫 실행 때 마인크래프트·Fabric·Java·모드를 자동으로 받습니다(몇 분 걸릴 수 있습니다).</li>
 </ol>
 </section>
 <section class="install-panel">
 <h2>업데이트</h2>
 <p>할 일이 없습니다. 실행할 때마다 바뀐 파일만 자동으로 받습니다.</p>
-<p class="note">서버가 "모드팩 버전이 다릅니다"라고 하면 게임을 끄고 아이콘(또는 Prism)으로 다시 실행하세요. 새 버전이 막 나왔을 때는 최대 10분쯤 늦게 반영될 수 있습니다.</p>
+<p class="note">서버가 "모드팩 버전이 다릅니다"라고 하면 게임을 끄고 아이콘으로 다시 실행하세요. 새 버전이 막 나왔을 때는 최대 10분쯤 늦게 반영될 수 있습니다.</p>
 </section>
 <section class="install-panel">
-<h2>CurseForge로 혼자 해 보기</h2>
-<p>서버 없이 싱글플레이만 하려면 <a href="https://github.com/foofoocom/minecraft-warfare/releases/latest">릴리스 페이지</a>의 <code>Call-of-Minecraft-…-curseforge.zip</code>을 CurseForge 앱의 Create Custom Profile → Import로 불러와도 됩니다. 이 방법은 자동 업데이트가 되지 않습니다.</p>
+<h2>지우기</h2>
+<p>Windows 설정 → 앱 → 설치된 앱 → <b>Call of Minecraft : Minecraft Warfare</b> → 제거. Prism Launcher에 추가했다면 이 게임만 지우고, Prism Launcher와 다른 모드팩은 그대로 둡니다.</p>
 </section>
 <section class="install-panel">
 <h2>문제가 생기면</h2>
 <ul>
+<li>설치 중 "Prism Launcher가 켜져 있습니다"가 뜨면 Prism Launcher를 닫고 다시 실행하세요.</li>
 <li>실행 전 창에서 오류가 나면 인터넷 연결을 확인하고 다시 실행하세요.</li>
 <li>게임이 바로 꺼지면 뜨는 로그 창의 내용을 알려 주세요.</li>
 </ul>
 </section>
-</main></body></html>
+<details id="more"><summary>다른 방법으로 설치 (고급)</summary>
+<h3>Prism Launcher에 직접 넣기 (Mac·Linux 포함)</h3>
+<ol>
+<li>Prism Launcher(9.0 이상)에 <b>계정 → 계정 관리 → Microsoft 추가</b>로 로그인되어 있어야 합니다. 마인크래프트 자바 에디션을 산 계정이어야 합니다. 아직 없다면 <a href="https://prismlauncher.org/download/">Prism Launcher</a>(무료 공식 런처)를 먼저 설치합니다.</li>
+<li>아래 버튼으로 <b>Call-of-Minecraft-Minecraft-Warfare.zip</b>을 받아, Prism 창에 끌어다 놓고 확인을 누릅니다.<br>
+<a class="btn" href="https://github.com/callofminecraft-fo/callofminecraft-fo.github.io/releases/latest/download/Call-of-Minecraft-Minecraft-Warfare.zip">Prism용 zip 받기</a></li>
+<li>새로 생긴 <b>Call-of-Minecraft-Minecraft-Warfare</b>을 두 번 눌러 실행합니다. 첫 실행 때 마인크래프트·Fabric·Java·모드를 자동으로 받습니다.</li>
+</ol>
+<h3>CurseForge로 혼자 해 보기</h3>
+<p>서버 없이 싱글플레이만 하려면 <a href="https://github.com/callofminecraft-fo/callofminecraft-fo.github.io/releases/latest">릴리스 페이지</a>의 <code>Call-of-Minecraft-…-curseforge.zip</code>을 CurseForge 앱의 Create Custom Profile → Import로 불러와도 됩니다. 이 방법은 자동 업데이트가 되지 않습니다.</p>
+<p class="note">설치 파일 안의 런처는 <a href="https://prismlauncher.org/">Prism Launcher</a>(GPL-3.0)를 바꾸지 않고 그대로 넣은 것입니다.</p>
+</details>
+</main>
+<script>
+(function(){var ua=navigator.userAgent||"",p=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||"";
+if(!/win/i.test(p+" "+ua)){document.getElementById("other-os").hidden=false;document.getElementById("more").open=true;}})();
+</script>
+</body></html>

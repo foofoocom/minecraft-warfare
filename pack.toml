@@ -1,12 +1,12 @@
 name = "Call of Minecraft : Minecraft Warfare"
 author = "Breachpoint"
-version = "0.16.0"
+version = "0.16.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0b6212c3dfbdea38f7772b80ff4e86577e7d978dff304d5321cba919d6d7cf72"
+hash = "dce42b308a969e830efff417f93bc9f5cf86855b7953d58bebaab87a2bfc08f8"
 
 [versions]
 minecraft = "26.3"

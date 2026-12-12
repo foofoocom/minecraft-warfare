@@ -1,8 +1,8 @@
 name = "Breachpoint"
-filename = "breachpoint-0.16.0.jar"
+filename = "breachpoint-0.16.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/foofoocom/minecraft-warfare/releases/download/v0.16.0/breachpoint-0.16.0.jar"
+url = "https://github.com/callofminecraft-fo/callofminecraft-fo.github.io/releases/download/v0.16.1/breachpoint-0.16.1.jar"
 hash-format = "sha512"
-hash = "bf2b017ffe9d1f1561c766d682fd0c1240236b03e6b9c5bbe2b9e8c315ab3943fe0b279a7b008ff9c415ce8069c8addbb8bc0370380b2df55fd19a76416e6aed"
+hash = "eca9664f522b171c299f57d02bc433319a0ea00a4ef0767f4e2c89874788a036c60a6b7590627ca1c7166f53ff4baff3b720bee8c395e0d0fe03c6dc60d7e596"
